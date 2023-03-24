@@ -4,10 +4,9 @@
 [Project Name] is an open-source [description of project]. It aims to provide a safe and anonymous platform for users to share their thoughts and feelings with others without the fear of judgment or repercussions.
 Features
 
-    Anonymity: Users can post messages without revealing their identities.
-    Profile: Users can create profiles and view other users' profiles.
-    Karma: Users can earn karma points based on the quality of their messages and interactions.
-    Short Reels: Users can share short video clips or images like Instagram reels.
+    Anonymity: Users can post messages without revealing their identities, or have 1-to-1 chats with others.
+    Karma: Users can earn karma points based on the quality of their messages and interactions (Anonymously voted by others)
+    
 
 ### Installation
 
